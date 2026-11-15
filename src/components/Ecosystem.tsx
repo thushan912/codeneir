@@ -286,7 +286,7 @@ export const Ecosystem: React.FC = () => {
             {/* Modal Header */}
             <button
               onClick={() => setSelectedProduct(null)}
-              className="absolute top-5 right-5 p-1.5 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-slate-100 transition-colors"
+              className="absolute top-5 right-5 z-10 p-1.5 bg-slate-900 border border-slate-800 rounded-full text-slate-400 hover:text-slate-100 transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
