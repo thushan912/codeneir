@@ -234,6 +234,7 @@ Not yet tested end-to-end: the actual mailbox login, because the mailbox passwor
 - Login loops or origin errors: set `DISABLE_ORIGIN_CHECK=true` in `.env`, run `sudo docker compose up -d`, and retest. Document the change.
 - Cookie problems: confirm `COOKIE_DOMAIN=inbox.codeneir.com` and `COOKIE_PATH=/`.
 - TLS hostname mismatch: use `business135-1.web-hosting.com` for IMAP/SMTP, or enable "Accept an invalid certificate" in the server settings when only `mail.codeneir.com` is available.
+- "Authentication failed / Could not save server" with `SMTP connection failed to codeneir.com:465`: the server address is wrong. Use `business135-1.web-hosting.com`; `codeneir.com` points to the website/CDN and times out on mail ports.
 - Database shell: `sudo docker compose exec db mariadb -u root -p` (use `DB_ROOT_PASSWORD`).
 
 ## Pinned versions
