@@ -7,3 +7,9 @@ coverage/
 .env*
 !.env.example
 uploads/
+
+# Codeneir Mail deployment secrets and backups
+inbox/.env
+inbox/backups/
+inbox/cloudflared/creds*.json
+inbox/jwt-guard/node_modules/

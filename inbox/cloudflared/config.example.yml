@@ -1,0 +1,14 @@
+# Reference only.
+#
+# The codeneir-inbox tunnel uses remotely managed configuration
+# (config_src=cloudflare) applied through the Cloudflare API:
+#
+#   inbox.codeneir.com -> http://guard:8080
+#
+# docker-compose.yml runs cloudflared with TUNNEL_TOKEN and does not mount
+# this file. Keep it for documentation and manual recovery scenarios.
+tunnel: 4ab1db77-1baf-4a56-ad7b-fdcd5d8f05f8
+ingress:
+  - hostname: inbox.codeneir.com
+    service: http://guard:8080
+  - service: http_status:404

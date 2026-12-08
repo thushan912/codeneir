@@ -1,0 +1,10 @@
+{
+  "name": "codeneir-inbox-jwt-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Validates Cloudflare Access JWT at the origin before proxying to Cypht.",
+  "dependencies": {
+    "jose": "6.3.0"
+  }
+}

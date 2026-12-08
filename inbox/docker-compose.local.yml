@@ -1,0 +1,11 @@
+# Local-only override for the first private test.
+#
+# Usage:
+#   docker compose -f docker-compose.yml -f docker-compose.local.yml up -d db cypht
+#
+# This publishes Cypht on 127.0.0.1:8080 only. It is NOT used in production,
+# where no ports are published and Cloudflare Tunnel reaches the JWT guard.
+services:
+  cypht:
+    ports:
+      - "127.0.0.1:8080:80"
